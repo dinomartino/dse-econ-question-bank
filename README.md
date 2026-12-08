@@ -1,8 +1,6 @@
 # DSE Economics question bank
 
-Past paper multiple-choice questions for Hong Kong DSE Economics, as data files: 1,759
-questions in 72 topics, from HKCEE, HKALE and HKDSE papers, each in English and Chinese with
-its official answer.
+Past paper questions for Hong Kong DSE Economics, as data files: 1,759 multiple-choice questions in 72 topics and 507 long questions in 50 topics, from HKCEE, HKALE and HKDSE papers, each in English and Chinese with its official answer or marking scheme.
 
 ## Files
 
@@ -10,6 +8,7 @@ its official answer.
   search index with the plain words of every question.
 - `topics/<topic>.json`: the questions of one topic, oldest paper first. A passage shared by
   several questions stands above them. Diagrams are inside the file.
+- `lq/<topic>.json`: the long questions of one topic (a whole question, or the parts of it in that topic), oldest paper first, each part with its marking scheme. `manifest.json`'s `lq` block lists these files and their search index. A question appears only where the examination authority published its marking scheme in both languages.
 
 The files are read by a worksheet editor for teachers, which shows them as a read-only bank
 to pick questions from. Base address for reading them:
