@@ -1,6 +1,6 @@
 # DSE Economics question bank
 
-Past paper questions for Hong Kong DSE Economics, as data files: 1,759 multiple-choice questions in 72 topics and 507 long questions in 50 topics, from HKCEE, HKALE and HKDSE papers, each in English and Chinese with its official answer or marking scheme.
+Past paper questions for Hong Kong DSE Economics, as data files: 1,759 multiple-choice questions in 72 topics and 510 long questions in 50 topics, from HKCEE, HKALE and HKDSE papers, each in English and Chinese with its official answer or marking scheme.
 
 ## Files
 
